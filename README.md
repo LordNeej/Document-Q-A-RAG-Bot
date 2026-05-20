@@ -90,6 +90,10 @@ streamlit run app.py
 The app opens at `http://localhost:8501`.
 
 ---
+## Screenshot
+<img width="1913" height="1072" alt="image" src="https://github.com/user-attachments/assets/3a8289ba-adf1-473e-b6a6-de2bcb2dc829" />
+
+<img width="1917" height="1075" alt="image" src="https://github.com/user-attachments/assets/c057c18c-7ad1-4ca4-a17e-23cea5ddcb25" />
 
 ## How it works
 
